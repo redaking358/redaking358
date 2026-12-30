@@ -1,16 +1,39 @@
-## Hi there 👋
+<h1 align="center">👑 REDA KING</h1>
 
-<!--
-**redaking358/redaking358** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="sword-shield.png" width="400">
+</p>
 
-Here are some ideas to get you started:
+<h2 align="center">⚔️ Learn • Build • Protect</h2>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  🇱🇾 Libyan Developer
+</p>
+
+---
+
+## 👨🏻‍💻 About Me
+
+- 👤 Name: Reda King
+- 🎂 Age: 18
+- 🇱🇾 Country: Libya
+- 🐍 Currently learning Python
+- 🌱 Beginner Programmer
+- 🌐 Exploring Web Development
+- 🔐 Interested in Cybersecurity
+
+## 🎯 My Goal
+
+To become a skilled software developer
+and cybersecurity specialist.
+
+I believe in learning by building,
+solving problems, and improving every day.
+
+---
+
+<p align="center">
+  <b>Stay Curious. Build with Purpose.</b>
+  <br>
+  ⚔️ REDA KING
+</p>
