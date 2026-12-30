@@ -1,7 +1,7 @@
 <h1 align="center">👑 REDA KING</h1>
 
 <p align="center">
-  <img src="./sword-shield.png" width="500">
+  <img src="./2EF45A44-6393-4523-9C5E-FE03F87F7126.png" width="500">
 </p>
 
 <h2 align="center">⚔️ LEARN • BUILD • PROTECT</h2>
