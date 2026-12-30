@@ -1,10 +1,10 @@
 <h1 align="center">👑 REDA KING</h1>
 
 <p align="center">
-  <img src="./sword-shield.png"width="500">
+  <img src="./sword-shield.png" width="500">
 </p>
 
-<h2 align="center">⚔️ Learn • Build • Protect</h2>
+<h2 align="center">⚔️ LEARN • BUILD • PROTECT</h2>
 
 <p align="center">
   🇱🇾 Libyan Developer
@@ -16,24 +16,36 @@
 
 - 👤 Name: Reda King
 - 🎂 Age: 18
-- 🇱🇾 Country: Libya
-- 🐍 Currently learning Python
-- 🌱 Beginner Programmer
-- 🌐 Exploring Web Development
-- 🔐 Interested in Cybersecurity
+- 🇱🇾 From: Libya
+- 🐍 Currently Learning: Python
+- 🌱 Level: Beginner Programmer
+- 💻 Interested in: Programming
+- 🌐 Exploring: Web Development
+- 🔐 Future Goal: Cybersecurity
 
-## 🎯 My Goal
+## 🚀 My Journey
 
-To become a skilled software developer
-and cybersecurity specialist.
+I am a beginner programmer passionate
+about technology and software development.
 
-I believe in learning by building,
-solving problems, and improving every day.
+Currently learning Python and exploring
+different programming technologies.
+
+I believe in learning by doing,
+building projects, and improving every day.
+
+## 🎯 My Goals
+
+- Master Python.
+- Learn Web Development.
+- Build useful software projects.
+- Study Cybersecurity.
+- Become a professional developer.
 
 ---
 
-<p align="center">
-  <b>Stay Curious. Build with Purpose.</b>
-  <br>
-  ⚔️ REDA KING
-</p>
+<h3 align="center">
+  Stay Curious. Build with Purpose.
+</h3>
+
+<h2 align="center">⚔️ REDA KING 👑</h2>
